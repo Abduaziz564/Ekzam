@@ -1,0 +1,38 @@
+export const seedUsers = [
+  {
+    id: 'admin-1',
+    name: 'Admin',
+    email: 'admin@uyoldi.uz',
+    password: 'admin123',
+    role: 'admin',
+    phone: '+998 90 000 00 01',
+    createdAt: '2026-01-10T09:00:00.000Z',
+  },
+  {
+    id: 'user-demo',
+    name: 'Aziz Karimov',
+    email: 'user@uyoldi.uz',
+    password: '123456',
+    role: 'user',
+    phone: '+998 90 123 45 67',
+    createdAt: '2026-03-04T11:30:00.000Z',
+  },
+  {
+    id: 'user-2',
+    name: 'Dilnoza Yusupova',
+    email: 'dilnoza@uyoldi.uz',
+    password: '123456',
+    role: 'user',
+    phone: '+998 91 222 33 44',
+    createdAt: '2026-04-18T08:15:00.000Z',
+  },
+  {
+    id: 'user-3',
+    name: 'Jasur Toshmatov',
+    email: 'jasur@uyoldi.uz',
+    password: '123456',
+    role: 'user',
+    phone: '+998 93 555 66 77',
+    createdAt: '2026-05-22T14:40:00.000Z',
+  },
+]
